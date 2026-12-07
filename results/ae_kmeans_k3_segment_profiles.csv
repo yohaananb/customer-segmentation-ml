@@ -1,0 +1,4 @@
+Segment,N_customers,Pct,Recency,Frequency,Monetary,AvgLineValue,AvgQtyPerLine,ProductDiversity,PurchaseSpan,ActiveMonths,Median_Monetary,Median_AvgLineValue,Median_AvgQtyPerLine
+Loyal High-Value,623,14.4,26.7,13.1,8141.6,56.6,33.5,106.8,282.5,7.0,3717.4,32.3,17.8
+Regular Mid-Value,2072,47.8,63.0,4.0,1298.8,15.3,9.0,81.8,182.7,3.3,925.8,16.0,8.7
+One-Time Lapsed,1638,37.8,155.4,1.1,444.6,57.6,35.0,18.4,6.0,1.1,265.7,17.7,10.0

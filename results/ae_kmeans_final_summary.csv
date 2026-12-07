@@ -1,0 +1,2 @@
+Model,Input_features,Representation_dim,K,Silhouette,Davies_Bouldin,Cluster_sizes,Smallest_cluster_%,Reconstruction_MSE
+Autoencoder + K-Means,8,3,3,0.441,0.898,"[2072, 1638, 623]",14.4,0.075
